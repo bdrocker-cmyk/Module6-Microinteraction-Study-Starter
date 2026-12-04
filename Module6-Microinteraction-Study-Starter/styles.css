@@ -127,11 +127,26 @@ transform: scale(0.96);
 }
 
 /* TODO: visible input focus and persistent selected state that is not color-only. */
+.choice input:checked + label{
+  border-width: .25rem;
+  background-color: var(--accent);
+}
+.choice input:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
 summary {
   cursor: pointer;
   font-weight: 700;
 }
-
+summary:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+details[open] summary {
+font-weight: 700;
+text-decoration: underline;
+}
 .confirmation {
   margin-top: .75rem;
   padding: 1rem;
