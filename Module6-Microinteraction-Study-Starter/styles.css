@@ -85,7 +85,7 @@ footer {
   background: currentColor;
 }
 
-/* TODO: action hover, focus-visible, and active states with explicit transitions. */
+
 .action:hover{
   background: var(--accent);
   color: var(--brand);
@@ -134,7 +134,7 @@ transform: scale(0.96);
   color: #444;
 }
 
-/* TODO: visible input focus and persistent selected state that is not color-only. */
+
 .choice input:checked + label{
   border-width: .25rem;
   background-color: var(--accent);
@@ -163,8 +163,7 @@ text-decoration: underline;
 details[open] .confirmation {
   animation: confirm 300ms ease-out both;
 }
-/* TODO: apply at least three purposeful effects across the study. */
-/* TODO: create and trigger one short, finite keyframe animation. */
+
 @keyframes confirm {
   0% {
     transform: scale(.9);
@@ -179,7 +178,7 @@ details[open] .confirmation {
     opacity: 1;
   }
 }
-/* TODO: add a tested reduced-motion strategy that preserves all feedback. */
+
 footer {
   padding-block: 2rem;
 }
