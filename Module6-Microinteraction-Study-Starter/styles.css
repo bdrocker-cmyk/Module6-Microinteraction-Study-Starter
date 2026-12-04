@@ -69,19 +69,26 @@ footer {
   display: inline-block;
   padding: .75rem 1rem;
   background: var(--brand);
+  background-image: linear-gradient(to right, #234d36, #376b48);
   color: var(--paper);
   border-radius: .4rem;
-  /* TODO: default action surface. */
+  
 }
 
 .action::after {
-  /* TODO: decorative pseudo-element with empty content. */
+  content: "-";
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: currentColor;
 }
 
 /* TODO: action hover, focus-visible, and active states with explicit transitions. */
 .action:hover{
   background: var(--accent);
   color: var(--brand);
+  filter: brightness(1.2);
 }
 .action:focus-visible{
   outline: 2px solid var(--focus);
@@ -130,6 +137,7 @@ transform: scale(0.96);
 .choice input:checked + label{
   border-width: .25rem;
   background-color: var(--accent);
+  box-shadow: 0 2px 5px #777;
 }
 .choice input:focus-visible {
   outline: 2px solid var(--focus);
