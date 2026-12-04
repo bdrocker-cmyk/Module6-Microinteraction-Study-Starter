@@ -30,7 +30,7 @@
     </head>
     <body>
         <h1>Microinteraction Study Notes</h1>
-        <p><strong>Student:</strong> [Name] &nbsp; <strong>Study context:</strong> [Context]</p>
+        <p><strong>Student:</strong> Blaine Rocker; <strong>Study context:</strong> Running Application for Beginners</p>
         <h2>1. Purpose and semantic baseline</h2>
         <table>
             <tr>
@@ -41,21 +41,22 @@
             </tr>
             <tr>
                 <td>Action</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Allows users to view a beginner training plan for running.</td>
+                <td>Anchor element used to navigate to the training plan section.</td>
+                <td>The link text is visible and clickable, but without CSS, it may not have the same visual emphasis or styling.</td>
             </tr>
             <tr>
+
                 <td>Selection/status</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Allows users to select their running experience level.</td>
+                <td>Radio buttons are used to provide a set of mutually exclusive options.</td>
+                <td>The radio buttons are visible and functional.</td>
             </tr>
             <tr>
                 <td>Disclosure/confirmation</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Allows users to view the beginner running program details.</td>
+                <td>Details element is used to provide a collapsible section for the program information.</td>
+                <td>The details element is visible and usable without CSS. </td>
             </tr>            
         </table>
         <h2>2. State map</h2>
@@ -68,39 +69,39 @@
             </tr>
             <tr>
                 <td>Default</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Action</td>
+                <td>green background, rounded button shape, white text</td>
+                <td>Underline text identifies the link </td>
             </tr>
             <tr>
                 <td>Hover</td>
-                <td>[Response]</td>                    
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Action</td>                    
+                <td>Background color and brightness change.</td>
+                <td>Highlighted text and brightness change indicate interactivity.</td>
             </tr>
             <tr>
                 <td>Focus-visible</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>All three specimens</td>
+                <td>Outline border</td>
+                <td>outline provides a visible boundary for keyboard users, ensuring that the focus state is perceivable without relying solely on color.</td>
             </tr>
             <tr>
                 <td>Active</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Action</td>
+                <td>Button decreases in size</td>
+                <td>size change indicates the button is being pressed, providing a tactile feedback effect that does not rely on color.</td>
             </tr>
             <tr>
                 <td>Selected/checked</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Selection/status</td>
+                <td>green background, border width increase, box shadow</td>
+                <td>checked state is indicated by the presence of a filled circle and the change in background color, which is reinforced by the border width increase and box shadow, providing multiple visual cues beyond color alone.</td>
             </tr>
             <tr>
                 <td>Open and status/result</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Disclosure/confirmation</td>
+                <td>underlined summary text, confirmation message appears</td>
+                <td>expanded content indicates the open state </td>
             </tr>
         </table>
         <h2>3. Effects inventory</h2>
@@ -112,36 +113,36 @@
                 <th>MDN source</th>
             </tr>
             <tr>
-                <td>Pseudo-element</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td>Pseudo-element (action::after)</td>
+                <td>adds a decorative circle to the button for visual emphasis</td>
+                <td>link remains functional without the circle </td>
+                <td>https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Pseudo-elements</td>
             </tr>
             <tr>
-                <td>Effect 1</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td>linear-gradient - .action</td>
+                <td> provides a visual depth to the training plan link</td>
+                <td>a solid background remains visible without the gradient</td>
+                <td>https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/gradient/linear-gradient</td>
             </tr>
             <tr>
-                <td>Effect 2</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td>Box-shadow - .choice input:checked + label</td>
+                <td>provides a visual indication of the selected state</td>
+                <td>a solid border remains visible without the box shadow</td>
+                <td>https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow</td>
             </tr>
             <tr>
-                <td>Effect 3</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
-                <td>[URL]</td>
+                <td>Brightness filter - .action:hover</td>
+                <td>provides a visual feedback on hover</td>
+                <td>the button remains visible without the brightness filter</td>
+                <td>https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/filter</td>
             </tr>
         </table>
         <h2>4. Motion and CSS explanation</h2>
-        <p><strong>Transition 1:</strong> [Selector, trigger, explicit properties, duration/easing, and purpose]</p>
-        <p><strong>Transition 2:</strong> [Selector, trigger, explicit properties, duration/easing, and purpose]</p>
-        <p><strong>Keyframe animation:</strong> [Name, waypoints, trigger, iteration count, and purpose]</p>
-        <p><strong>Why these properties:</strong> [Connect choices to layout/paint/composition.]</p>
-        <p><strong>Reduced-motion alternative:</strong> [What is removed/replaced and how feedback remains.]</p>
+        <p><strong>Transition 1:</strong> .action:active, pressing training plan link, transform scale(0.96), 150ms ease, provides feedback to indicate the button is being pressed.</p>
+        <p><strong>Transition 2:</strong> .action:hover, hovering over training plan link, filter brightness(1.2), 150ms ease,povides visual feedback to indicate the button is interactive.</p>
+        <p><strong>Keyframe animation:</strong> confirm, 0%, 70%, 100%, opening the running program, iteration: 1, provides a smooth transition for the confirmation message to appear.</p>
+        <p><strong>Why these properties:</strong> Transform and opacity allow visual changes without changing the layout. The brightness filter provides feedback without change of dimensions. </p>
+        <p><strong>Reduced-motion alternative:</strong> Intention is to turn off transitions/animations while keeping visual cues.
         <h2>5. Test record</h2>
         <table>
             <tr>
@@ -151,41 +152,41 @@
             </tr>
             <tr>
                 <td>Keyboard and focus</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>used tab to navigate through the specimens, focus outline is visible on all interactive elements</td>
+                <td>Pass</td>
             </tr>
             <tr>
                 <td>Pointer and no hover-only information</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>all interactive elements are accessible via pointer and provide feedback without relying on hover states</td>
+                <td>Pass</td>
             </tr>
             <tr>
                 <td>Reduced motion</td>
-                <td>[Response]</td>                    
-                <td>[Response]</td>
+                <td>transitions and animations are disabled, but visual feedback remains</td>
+                <td>Corrected a syntax error replacing a comma with curly bracket after .action Retest successful</td>
             </tr>
             <tr>
                 <td>Narrow width and 200% zoom</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>content remains accessible and readable at both narrow widths and high zoom levels(320px and 200% zoom)</td>
+                <td>Pass</td>
             </tr>
             <tr>
                 <td>Effects/CSS unavailable</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>all elements are accessible and functional without CSS special effects</td>
+                <td>Pass</td>
             </tr>
             <tr>
                 <td>Performance recording</td>
-                <td>[Response]</td>
-                <td>[Response]</td>
+                <td>Chrome devtools recorded INP of 27ms, CLS of 0, 34ms render and 43ms paint times</td>
+                <td>showed responsive performance, no repairs needed</td>
             </tr>
         </table>
-        <p><strong>Screenshot filenames and what each proves:</strong> [Response]</p>
-        <p><strong>Repair and retest summary:</strong> [Response]</p>
+        <p><strong>Screenshot filenames and what each proves:</strong> reduced-motion-screenshot.png shows that reduced motion preference is enabled in chromedevtools and that the expanded running program is visible. 200%-zoom-screenshot.png shows that the content remains accessible and readable at 200% zoom. narrow-width-screenshot.png shows that the content remains accessible and readable at a narrow width of 320px.</p>
+        <p><strong>Repair and retest summary:</strong> Corrected a syntax error replacing a comma with curly bracket after .action Retest successful.</p>
         <h2>6. AI disclosure</h2>
-        <p><strong>Tool and purpose, or none:</strong> [Response]</p>
-        <p><strong>Prompt/task:</strong> [Response]</p>
-        <p><strong>Accepted, changed, or rejected output:</strong> [Response]</p>
-        <p><strong>How I verified it with sources and tests:</strong> [Response]</p>
+        <p><strong>Tool and purpose, or none:</strong> ChatGPT was used to propose CSS syntax for reduced motion.</p>
+        <p><strong>Prompt/task:</strong> I requested links that would provide guidance on how to implement a reduced motion alternative for CSS transitions and animations,not the code itself. </p>
+        <p><strong>Accepted, changed, or rejected output:</strong> I accepted the MDN link "prefers-reduced-motion" and used it to implement a reduced motion alternative in the CSS. .</p>
+        <p><strong>How I verified it with sources and tests:</strong> I tested the implementation in different browsers and confirmed that the reduced motion alternative works as expected.</p>
     </body>
 </html>

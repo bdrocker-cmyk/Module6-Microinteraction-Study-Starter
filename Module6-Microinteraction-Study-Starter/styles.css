@@ -69,9 +69,10 @@ footer {
   display: inline-block;
   padding: .75rem 1rem;
   background: var(--brand);
-  background-image: linear-gradient(to right, #234d36, #376b48);
+   background-image: linear-gradient(to right, #234d36, #376b48); 
   color: var(--paper);
   border-radius: .4rem;
+  transition: transform 150ms, filter 150ms;
   
 }
 
@@ -88,7 +89,7 @@ footer {
 .action:hover{
   background: var(--accent);
   color: var(--brand);
-  filter: brightness(1.2);
+   filter: brightness(1.2); 
 }
 .action:focus-visible{
   outline: 2px solid var(--focus);
@@ -137,7 +138,7 @@ transform: scale(0.96);
 .choice input:checked + label{
   border-width: .25rem;
   background-color: var(--accent);
-  box-shadow: 0 2px 5px #777;
+   box-shadow: 0 2px 5px #777; 
 }
 .choice input:focus-visible {
   outline: 2px solid var(--focus);
@@ -159,9 +160,25 @@ text-decoration: underline;
   margin-top: .75rem;
   padding: 1rem;
 }
-
+details[open] .confirmation {
+  animation: confirm 300ms ease-out both;
+}
 /* TODO: apply at least three purposeful effects across the study. */
 /* TODO: create and trigger one short, finite keyframe animation. */
+@keyframes confirm {
+  0% {
+    transform: scale(.9);
+    opacity: 0;    
+  }
+  70%{
+    transform: scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
 /* TODO: add a tested reduced-motion strategy that preserves all feedback. */
 footer {
   padding-block: 2rem;
@@ -174,5 +191,13 @@ footer {
 
   .specimen:last-child {
     grid-column: 1 / -1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .action {
+  transition: none;
+}
+  details[open] .confirmation {
+    animation: none;
   }
 }
