@@ -4,7 +4,9 @@ Required files:
 - index.html: responsive three-specimen study scaffold
 - styles.css: shared tokens, layout foundations, and TODO markers
 - study-notes.html: purposes, states, effects, tests, code defense, and AI disclosure
-- README.txt: replace this text with your project description and testing notes
+- Running Microinteraction Study
+This site is a running app designed to give users with beginner training information. The three microinteractions let users select a training plan, select experience level and expand the training details. CSS effects/animations give visual feedback during the interactions.
+Testing Notes: I tested keyboard nav, pointer interactions, reduced motion, 320px screen width, 200% zoom, and performance. I had to correct a syntax error within the reduced motion media query and retested.
 
 Use:
 1. Extract the folder before editing.
